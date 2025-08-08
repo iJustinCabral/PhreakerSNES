@@ -1,0 +1,2 @@
+/usr/bin/ar qc libpx.a CMakeFiles/px.dir/core/core.c.o CMakeFiles/px.dir/gfx/gfx.c.o CMakeFiles/px.dir/platform/host/host.c.o
+/usr/bin/ranlib libpx.a

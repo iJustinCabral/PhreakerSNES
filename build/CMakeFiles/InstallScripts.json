@@ -1,0 +1,11 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/vader/Developer/snes_engine/build/cmake_install.cmake",
+		"/Users/vader/Developer/snes_engine/build/engine/cmake_install.cmake",
+		"/Users/vader/Developer/snes_engine/build/tools/cmake_install.cmake",
+		"/Users/vader/Developer/snes_engine/build/tools/assetc/cmake_install.cmake",
+		"/Users/vader/Developer/snes_engine/build/examples/hello_mode1/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
